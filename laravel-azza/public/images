@@ -1,0 +1,1 @@
+<img src="{{ asset('images/nama-file-anda.png') }}" alt="Deskripsi" class="w-full h-auto rounded-2xl">
